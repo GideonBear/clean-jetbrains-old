@@ -120,7 +120,7 @@ repos:
         pass_filenames: false # Check all files to be thorough
         args: [.] # Removes default `--ignore-missing-imports`
         additional_dependencies:
-          - packaging==26.3
+          - packaging==26.4
 
   - repo: https://github.com/tox-dev/pyproject-fmt
     rev: v2.31.2
